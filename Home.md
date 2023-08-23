@@ -1,4 +1,3 @@
-Welcome to the CoderTeam-Tercer-Semestre wiki!
 ![coder](https://github.com/CodeSystem2022/Proyecto-Integrador-PYTHON-CoderTeam-Tercer-Semestre-2023/assets/112595785/212d4dbe-87ba-467c-a148-bb3dd2c99215)
 
 
