@@ -28,7 +28,7 @@ Conoce al talentoso equipo detrás de CoderTeam:
 - [Adan Gomez](https://github.com/2022Adan)
 - [Gonzalo Quiroga Sassu](https://github.com/GonzaloQuirogaS)
 - [Marcelo Lamas](https://github.com/MarceloLamas)
-- [Natan Jabie](https://github.com/wildBlueTurtle)
+- [Nатаи Јаbiе](https://github.com/wildBlueTurtle)
 - [Vero Cárdenas](https://github.com/0794GonzaloQuirogaS)
 - [Nazareno Martin](https://github.com/nazarenomartin)
 - [Diego Alvarez](https://github.com/DiegooAlvarez44)
